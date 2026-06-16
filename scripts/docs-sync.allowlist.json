@@ -1,0 +1,14 @@
+[
+  "POST /api/card-designs/import-veintiuno",
+  "DELETE /api/card-designs/import-veintiuno",
+  "PATCH /api/cards/{id}",
+  "POST /api/dev/reset",
+  "GET /api/health",
+  "GET /api/openapi.json",
+  "GET /api/remote-wallets/{id}/balance",
+  "GET /api/remote-wallets/{id}/connection-string",
+  "POST /api/settings/domain-probe",
+  "GET /api/users/{userId}/role",
+  "GET /api/plugins",
+  "PATCH /api/plugins/{plugin}"
+]
